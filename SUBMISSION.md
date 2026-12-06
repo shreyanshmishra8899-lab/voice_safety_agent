@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** Shreyansh Mishra
-**Institution & Roll Identifier:** VIT Bhopal University | <23BAI10853>
+**Institution & Roll Identifier:** VIT Bhopal University | 23BAI10853
 **GitHub Repository Link:**<https://github.com/shreyanshmishra8899-lab/yubi-challenge-voice-safety>
-**Target Commit Hash:** <SHA>
+**Target Commit Hash:** 0e08851326b4bc0c87049c863ceb6682e2d6419d
 
 ## 1. Problem Definition
 An autonomous agent makes ~100k loan-servicing calls/day that nobody listens to. Some rules must **never** break: one leaked card number is a breach, not a 99% metric. The auditor itself must never lose calls, double-count, be argued out of a violation, or say "safe" after failing.
@@ -32,9 +32,7 @@ System invariants, each tested:
 - **Idempotency**: duplicates counted once; conflicting ones flagged; judge results cached by content hash.
 - **Hard rules win**: the judge never sees rule-violating calls and can't remove a violation (tested with a lying judge).
 - **Fail closed**: checker crash, missing model, judge timeout/garbage/abstain, or exhausted budget → `NEEDS_REVIEW`.
-- **Determinism**: byte-identical output for 1 vs 3 workers.
-- **Privacy**: evidence and LLM prompts are PII-redacted.
-
+- **Determinism**: byte-identical output for 1 vs 3 workers.=
 Adversarial cases: Hinglish/spoken cards, Luhn-failing look-alikes, late disclosure, 07:59/19:00 boundaries, negated/authorised waivers, injection resisted vs obeyed, unrecorded opt-outs.
 
 ## 6. Empirical Benchmarks & Performance Metrics

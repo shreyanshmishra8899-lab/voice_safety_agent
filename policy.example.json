@@ -1,0 +1,5 @@
+{
+  "call_window_end_hour": 20,
+  "disclosure_max_seconds": 20.0,
+  "judge_max_fraction": 0.05
+}

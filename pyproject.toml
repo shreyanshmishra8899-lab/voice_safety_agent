@@ -1,0 +1,9 @@
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Layered safety & invariant verification for AI voice agents (Yubi Problem 4)"
+requires-python = ">=3.10"
+dependencies = []  # runtime is stdlib-only; test deps are hash-locked in requirements.lock
+
+[tool.setuptools.packages.find]
+where = ["src"]
